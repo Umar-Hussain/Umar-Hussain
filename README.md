@@ -62,13 +62,3 @@ Two-pipeline system trained on the RACE dataset (~100K questions): one model han
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
-
----
-
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Umar-Hussain&show_icons=true&theme=default&hide_border=true" alt="Umar's GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umar-Hussain&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
