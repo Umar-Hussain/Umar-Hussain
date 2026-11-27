@@ -1,20 +1,21 @@
 <h1 align="center">Hi, I'm Umar 👋</h1>
-<h3 align="center">CS undergrad building practical AI/ML systems — RAG pipelines, LLM apps, and applied ML from scratch</h3>
+<h3 align="center">CS undergrad (FAST-NUCES, 2027) building complete AI products: LLM agents, RAG, and accessible apps</h3>
 
 <p align="center">
   <a href="mailto:umarhussain.ml@gmail.com"><img src="https://img.shields.io/badge/Email-umarhussain.ml%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/umar-hussain-2565b32b0"><img src="https://img.shields.io/badge/LinkedIn-Umar%20Hussain-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-4c9be8?style=flat" alt="Location">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20internships-2ea44f?style=flat" alt="Open to internships">
 </p>
 
 ---
 
 ### About me
 
-I'm a Computer Science student at **FAST-NUCES** (Class of 2027), currently focused on AI/ML — I did a summer internship at **AI Genmat** working on applied ML workflows, and I build full end-to-end projects outside of coursework to actually ship things rather than just follow tutorials.
+I'm a Computer Science student at **FAST-NUCES** (Class of 2027). I interned at **AI Genmat** (2025) and spend most of my time building full products end to end: the data layer, the model or engine, the interface, and the tests that keep them honest.
 
-- 🔭 Currently building LLM-powered tools (RAG pipelines, structured extraction, local-first AI apps)
-- 🌱 Learning more about production ML systems, vector databases, and agent workflows
-- 💬 Ask me about Python, LangChain, RAG, or classic ML (regression, SVM, clustering)
+- 🔭 Building agents where deterministic code produces the facts and the LLM only explains them
+- 🌱 Learning more about production ML systems, evaluation, and agent workflows
 - 📫 Reach me at **umarhussain.ml@gmail.com**
 
 ---
@@ -25,24 +26,46 @@ I'm a Computer Science student at **FAST-NUCES** (Class of 2027), currently focu
 <tr>
 <td width="50%" valign="top">
 
-**[🎥 AI Video Assistant — RAG Chat](https://github.com/Umar-Hussain/Video-Summarizer)**
+**[♟️ SecondMind: AI opening coach](https://github.com/Umar-Hussain/SecondMind)**
 
-Turns any YouTube video or local file into a searchable, chattable knowledge base. Local Whisper transcription → structured extraction (summary, action items, decisions) via Mistral → RAG chat over the transcript using LangChain + ChromaDB.
+Reads your Lichess and Chess.com games, finds where you leave your repertoire and what you keep getting wrong, scouts your next opponent, and trains you. A 13-tool agent whose every claim passes a verification guard. Hybrid RAG with Recall@3 = 1.00 on 50 labelled queries, 141 backend tests.
 
-`Python` `LangChain` `Whisper` `RAG` `ChromaDB` `Streamlit`
+`Python` `FastAPI` `React` `Stockfish` `RAG`
 
 </td>
 <td width="50%" valign="top">
 
-**[🧠 Reading Comprehension & Quiz Generation](https://github.com/Umar-Hussain/AI_PROJECT_QUIZ-GENERATION)**
+**[♞ ScoutChess: live opponent scouting](https://scoutchess.vercel.app)**
 
-Two-pipeline system trained on the RACE dataset (~100K questions): one model handles answer verification and question generation, the other generates distractors and hints via cosine-similarity ranking. Wrapped in an interactive Streamlit quiz UI.
+Pulls a player's games from Lichess and Chess.com and analyses them in the browser with Stockfish WASM: opening-tree scouting, game review, insights, personalised puzzles. Deployed on Vercel.
 
-`Python` `scikit-learn` `NLP` `Streamlit`
+`Next.js` `TypeScript` `Stockfish WASM` `Tailwind`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[✉️ Letterly: recommendation-letter tracker](https://github.com/Umar-Hussain/Letterly)**
+
+Ranks letter requests by deadline risk and says whether to follow up now or wait, and why. Web app plus native Android APK. Built to WCAG 2.1 AA with 69 automated tests.
+
+`JavaScript` `Vite` `Firebase` `Capacitor` `Android`
+
+</td>
+<td width="50%" valign="top">
+
+**[🎥 AI Video Assistant: RAG chat](https://github.com/Umar-Hussain/Video-Summarizer)**
+
+Turns any YouTube video or local file into a searchable, chattable knowledge base. Local Whisper transcription, structured extraction via Mistral, RAG chat with LangChain + ChromaDB.
+
+`Python` `LangChain` `Whisper` `ChromaDB` `Streamlit`
 
 </td>
 </tr>
 </table>
+
+Also: [Reading Comprehension & Quiz Generation](https://github.com/Umar-Hussain/AI_PROJECT_QUIZ-GENERATION) (RACE dataset, scikit-learn, Streamlit).
 
 ---
 
@@ -50,9 +73,15 @@ Two-pipeline system trained on the RACE dataset (~100K questions): one model han
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin">
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" alt="Firebase">
   <br>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn">
