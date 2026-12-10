@@ -3,24 +3,29 @@
 
 <p align="center">
   <a href="mailto:umarhussain.ml@gmail.com"><img src="https://img.shields.io/badge/Email-umarhussain.ml%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://umarhussainportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-umarhussainportfolio.vercel.app-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/umar-hussain-2565b32b0"><img src="https://img.shields.io/badge/LinkedIn-Umar%20Hussain-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-4c9be8?style=flat" alt="Location">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20internships-2ea44f?style=flat" alt="Open to internships">
+  <img src="https://img.shields.io/badge/Open%20to-paid%20internships%20%26%20part--time%20roles-2ea44f?style=flat" alt="Open to paid internships and part-time roles">
 </p>
 
 ---
 
 ### About me
 
-I'm a Computer Science student at **FAST-NUCES** (Class of 2027). I interned at **AI Genmat** (2025) and spend most of my time building full products end to end: the data layer, the model or engine, the interface, and the tests that keep them honest.
+I'm a Computer Science student at **FAST-NUCES** (Class of 2027). I interned at **AI GenMat** (2025), lead the Android app for my final-year project **SENSE-Path**, and spend most of my time building full products end to end: the data layer, the model or engine, the interface, and the tests that keep them honest.
 
 - 🔭 Building agents where deterministic code produces the facts and the LLM only explains them
 - 🌱 Learning more about production ML systems, evaluation, and agent workflows
+- 💼 Looking for a paid internship or part-time role: remote, or on-site in Islamabad / Rawalpindi
 - 📫 Reach me at **umarhussain.ml@gmail.com**
 
 ---
 
 ### 🚀 Featured projects
+
+**🦯 SENSE-Path (final-year project, team of 3)**: Android navigation assistant for blind and low-vision pedestrians on Pakistani roads. On-device hazard detection (YOLOv8 on ONNX/TFLite) with spoken English/Urdu warnings, sign reading, and turn-by-turn GPS directions. I lead the Android app, UX and accessibility: Compose UI, voice commands, TalkBack audit (0 errors on 12 screens), GPS routing and a 178-test suite. Code is private; demo on request.
+`Kotlin` `Jetpack Compose` `ONNX/TFLite` `YOLOv8` `OpenStreetMap`
 
 <table>
 <tr>
@@ -28,18 +33,18 @@ I'm a Computer Science student at **FAST-NUCES** (Class of 2027). I interned at 
 
 **[♟️ SecondMind: AI opening coach](https://github.com/Umar-Hussain/SecondMind)**
 
-Reads your Lichess and Chess.com games, finds where you leave your repertoire and what you keep getting wrong, scouts your next opponent, and trains you. A 13-tool agent whose every claim passes a verification guard. Hybrid RAG with Recall@3 = 1.00 on 50 labelled queries, 141 backend tests.
+Reads your Lichess and Chess.com games, finds where you leave your repertoire and what you keep getting wrong, scouts your next opponent, and trains you. A 13-tool agent whose every claim passes a verification guard. Hybrid RAG with Recall@3 = 1.00 on 50 labelled queries, 180 automated tests.
 
 `Python` `FastAPI` `React` `Stockfish` `RAG`
 
 </td>
 <td width="50%" valign="top">
 
-**[♞ ScoutChess: live opponent scouting](https://scoutchess.vercel.app)**
+**[♞ ScoutChess: live opponent scouting](https://scoutchess.vercel.app)** · [code](https://github.com/Umar-Hussain/scout)
 
-Pulls a player's games from Lichess and Chess.com and analyses them in the browser with Stockfish WASM: opening-tree scouting, game review, insights, personalised puzzles. Deployed on Vercel.
+Pulls a player's games from Lichess and Chess.com and builds opening-tree scouting reports, phase-by-phase player insights and training positions from your own losses. Stockfish WASM game review in progress. Deployed on Vercel.
 
-`Next.js` `TypeScript` `Stockfish WASM` `Tailwind`
+`Next.js` `TypeScript` `chess.js` `Tailwind`
 
 </td>
 </tr>
