@@ -6,7 +6,6 @@
   <a href="https://umarhussainportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-umarhussainportfolio.vercel.app-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/umar-hussain-2565b32b0"><img src="https://img.shields.io/badge/LinkedIn-Umar%20Hussain-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-4c9be8?style=flat" alt="Location">
-  <img src="https://img.shields.io/badge/Open%20to-paid%20internships%20%26%20part--time%20roles-2ea44f?style=flat" alt="Open to paid internships and part-time roles">
 </p>
 
 ---
@@ -17,7 +16,6 @@ I'm a Computer Science student at **FAST-NUCES** (Class of 2027). I interned at 
 
 - 🔭 Building agents where deterministic code produces the facts and the LLM only explains them
 - 🌱 Learning more about production ML systems, evaluation, and agent workflows
-- 💼 Looking for a paid internship or part-time role: remote, or on-site in Islamabad / Rawalpindi
 - 📫 Reach me at **umarhussain.ml@gmail.com**
 
 ---
